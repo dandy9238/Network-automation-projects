@@ -10,4 +10,5 @@
 **Tomorrow** Start my third module for Networking basics and Start the second of the python.
 
 #DailyNote DAY 3 14/12/26
-**Learned**
+**Learned** I got better exposure to mobile and wireless network, services provided by cell phones like; Talk, data, Wi-Fi, location and payments with NFC. Bluetooth, Wi-Fi as wireless services provided by cell phone.
+**Stuck**I dont really know how NFC work but I was able to understand it.
